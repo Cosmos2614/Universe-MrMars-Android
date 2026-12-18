@@ -1,0 +1,28 @@
+Planet textures used by Universe Mr.Mars
+
+Maps extracted from:
+"Solar system [REAL SCALE] 2k textures"
+Author: FyorDev
+Source: https://sketchfab.com/3d-models/solar-system-real-scale-2k-textures-febde2b6e3f64b06965620fd3ddc97c2
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+The Moon, Mercury, Earth, Mars, Venus, Jupiter, Saturn, Uranus and Neptune
+diffuse maps were extracted from the author's 4K GLB, resized, and assembled
+into planet-textures.png. Only the image maps are used; no 3D geometry or
+Sketchfab viewer code is included in the game.
+
+The GLB identifies Solar System Scope as the original source for its planet
+textures. Additional maps used for the Sun, Earth's clouds and night lights,
+and stars are from Solar System Scope:
+https://www.solarsystemscope.com/textures/
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+The original downloaded maps are preserved in the source folder.
+This is an independent project and is not affiliated with or endorsed by
+FyorDev, Sketchfab, or Solar System Scope.
+
+The Io, Europa, Ganymede and Callisto preview maps are locally generated
+procedural variations of the attributed Moon and Mars maps above. They are
+illustrative textures, not NASA/JPL satellite mosaics or scientific maps.
