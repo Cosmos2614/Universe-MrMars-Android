@@ -1,0 +1,36 @@
+{
+  "name": "universe-mrmars",
+  "version": "1.0.0",
+  "description": "Universe Mr.Mars para Windows",
+  "main": "main.cjs",
+  "author": "MR.MARS",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.mrmars.universe",
+    "productName": "Universe Mr.Mars",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.cjs",
+      "www/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Universe Mr.Mars"
+    }
+  }
+}
